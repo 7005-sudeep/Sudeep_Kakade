@@ -1,6 +1,6 @@
 Hi, I'm Sudeep Kakade 👋
 MS Electrical & Computer Engineering · Rutgers University (May 2027)
-Design Verification · RTL Design · AI Hardware Acceleration
+Design Verification · RTL Design · AI Hardware Acceleration.
 
 About Me
 MS ECE candidate at Rutgers combining 3 years of industry hardware validation at Capgemini with active research at WINLAB. I build UVM environments, RTL inference engines, and formal verification suites — from cloud server fleets to AI accelerator sub-blocks.
